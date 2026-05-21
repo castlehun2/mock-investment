@@ -1,0 +1,5 @@
+﻿투자_데이터.json
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.env
